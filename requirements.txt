@@ -1,0 +1,13 @@
+langgraph
+langchain
+langchain-openai
+openai
+pymupdf
+sentence-transformers
+faiss-cpu
+yfinance
+pandas
+ta
+python-dotenv
+apscheduler
+langgraph-checkpoint-sqlite
